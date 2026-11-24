@@ -12,7 +12,7 @@
             <div class="p-mv__image">
               <img src="/lp/img/mv-image.svg" alt="Slackで働くチームとクラゲくん" />
             </div>
-            <a class="c-btn p-mv__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+            <a class="c-btn p-mv__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
           </section>
 
           <!-- MODE -->
@@ -113,7 +113,7 @@
                   <h3 class="p-benefits__ttl">ひとりなら月¥2,980、<br />3人のチームでも¥5,980（税別）</h3>
                   <p class="p-benefits__text">クラゲディールは、シンプルな 3 段階の料金体系。人数に合わせて、ぴったりのプランを選べます。</p>
                   <p class="p-benefits__box p-benefits__box--accent">
-                    まずは<strong>14日間無料</strong>でお試しいただけます<br />（クレジットカード不要）。<br />Slack に追加するだけで、その日からご利用いただけます。
+                    <strong>2027年2月28日まで無料</strong>でお試しいただけます<br />（クレジットカード不要）。<br />Slack に追加するだけで、その日からご利用いただけます。
                   </p>
                 </div>
               </article>
@@ -140,9 +140,9 @@
             <h2 class="c-cta__ttl">いちばん軽いメモが、<br />いちばん賢い営業になる。</h2>
             <p class="c-cta__text">クラゲディールは、Slack にメモするだけで<br />AI機能が営業活動を自動でサポート！<br />余った時間はあなたのために使ってください。</p>
             <p class="c-cta__catch">
-              <span class="c-bubble c-bubble--orange">まずは14日間、<strong>すべての機能を無料</strong>で</span>
+              <span class="c-bubble c-bubble--orange">2月末まで、<strong>すべての機能を無料</strong>で</span>
             </p>
-            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
           </section>
 
           <!-- PRICE -->
@@ -151,7 +151,7 @@
               <p class="c-sec-ttl__en" lang="en">Price</p>
               <h2 class="c-sec-ttl__ja">シンプルな料金体系</h2>
             </div>
-            <p class="c-lead">どのプランも、最初の14日間は無料で<br />すべての機能をお試しいただけます。<br />無料期間中は人数の制限もありません。</p>
+            <p class="c-lead">2027年2月28日までは無料で<br />すべての機能をお試しいただけます。<br />無料期間中は人数の制限もありません。</p>
             <div class="p-price__list">
               <article class="p-price__plan">
                 <h3 class="p-price__name" lang="en">PERSONAL</h3>
@@ -268,16 +268,16 @@
             </div>
           </section>
 
-          <!-- CTA（14日間無料で試す） -->
+          <!-- CTA（2月末まで無料で試す） -->
           <section class="c-cta c-pixel">
             <img class="c-cta__illust" :src="KURAGE_ICON" alt="クラゲくん" />
-            <h2 class="c-cta__ttl">14日間無料で試す</h2>
+            <h2 class="c-cta__ttl">2月末まで無料で試す</h2>
             <ul class="c-check-list c-cta__list">
               <li>Slack に追加するだけ</li>
               <li>無料期間中はクレジットカード不要</li>
               <li>データはいつでも CSV で書き出せる</li>
             </ul>
-            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
           </section>
 
           <!-- ISSUE -->
@@ -382,16 +382,16 @@
             </div>
           </section>
 
-          <!-- CTA（14日間無料で試す） -->
+          <!-- CTA（2月末まで無料で試す） -->
           <section class="c-cta c-pixel c-pixel--top-only">
             <img class="c-cta__illust" :src="KURAGE_ICON" alt="クラゲくん" />
-            <h2 class="c-cta__ttl">14日間無料で試す</h2>
+            <h2 class="c-cta__ttl">2月末まで無料で試す</h2>
             <ul class="c-check-list c-cta__list">
               <li>Slack に追加するだけ</li>
               <li>無料期間中はクレジットカード不要</li>
               <li>データはいつでも CSV で書き出せる</li>
             </ul>
-            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+            <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
           </section>
   </LpFrame>
 </template>
@@ -405,14 +405,14 @@ import '~/assets/css/lp/top.css'
 
 const installUrl = 'https://api.kuragedeal.ai/slack/install'
 
-// 計測: 「14日間無料で試す」クリックをコンバージョンとして記録（UTM はインストールURLに引き継がない）。
+// 計測: 「2月末まで無料で試す」クリックをコンバージョンとして記録（UTM はインストールURLに引き継がない）。
 const { fire } = useConversion()
 function onTrialClick() {
   fire('trial')
 }
 
 const faqs = [
-  { q: '無料期間はどうなっていますか？', a: 'Slack に追加した日から14日間、すべての機能を無料で使えます。クレジットカードの入力は不要です。無料期間は1つのワークスペースにつき1回です。' },
+  { q: '無料期間はどうなっていますか？', a: '2027年2月28日まで、すべての機能を無料で使えます。クレジットカードの入力は不要で、無料期間中に自動で課金されることはありません。' },
   { q: '従来のSlack連携CRMとの違いは？', a: 'ほかの Slack 連携 CRM は、CRM を別に契約し、Slack は通知を受け取る場所として使います。クラゲディールは、記録・コーチング・メールの下書きまで、Slack の中だけで使えます。' },
   { q: '将来、別の CRM に移行できますか？', a: 'はい。クラゲディールのデータはいつでも CSV で書き出せます。組織が成長してより大規模な CRM が必要になった際、弊社は Salesforce 認定コンサルティングパートナーとして、移行先の選定からデータの引っ越しまでお手伝いします。' },
   { q: '何人まで使えますか？', a: 'TRIO は3人から1人ずつ追加でき（1人 月¥2,000（税別）・7人まで）、8〜10人なら TEAM がお得です。11人以上は、お問い合わせください。' },
@@ -441,7 +441,7 @@ usePageSeo({
   path: '/',
   title: 'クラゲディール — Slackだけで完結するAI営業支援ツール',
   description:
-    'Slack のボタンで、営業の記録が完了。AI が営業コーチとして毎朝ブリーフィングし、ディール確度・次の一手・メール下書きを支援します。ひとりから小さな営業チームまで。PERSONAL ¥2,980/月（税別）〜。14日間無料でお試しいただけます。',
+    'Slack のボタンで、営業の記録が完了。AI が営業コーチとして毎朝ブリーフィングし、ディール確度・次の一手・メール下書きを支援します。ひとりから小さな営業チームまで。PERSONAL ¥2,980/月（税別）〜。2027年2月28日まで無料でお試しいただけます。',
 })
 
 const softwareLd = {
@@ -454,9 +454,9 @@ const softwareLd = {
   description:
     'Slack のボタンで、営業の記録が完了する AI 営業支援ツール。AI が MEDDPICC コーチング・ディール確度の算出・メール下書きを支援する。',
   offers: [
-    { '@type': 'Offer', name: 'PERSONAL', price: 2980, priceCurrency: 'JPY', description: '1人まで。14日間の無料トライアル付き。' },
-    { '@type': 'Offer', name: 'TRIO', price: 5980, priceCurrency: 'JPY', description: '3人まで（4人目から1人ごとに+¥2,000、7人まで）。14日間の無料トライアル付き。' },
-    { '@type': 'Offer', name: 'TEAM', price: 14980, priceCurrency: 'JPY', description: '10人まで。14日間の無料トライアル付き。' },
+    { '@type': 'Offer', name: 'PERSONAL', price: 2980, priceCurrency: 'JPY', description: '1人まで。2027年2月28日まで無料。' },
+    { '@type': 'Offer', name: 'TRIO', price: 5980, priceCurrency: 'JPY', description: '3人まで（4人目から1人ごとに+¥2,000、7人まで）。2027年2月28日まで無料。' },
+    { '@type': 'Offer', name: 'TEAM', price: 14980, priceCurrency: 'JPY', description: '10人まで。2027年2月28日まで無料。' },
   ],
   publisher: { '@type': 'Organization', name: '株式会社shiro' },
 }

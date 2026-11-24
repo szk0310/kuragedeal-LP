@@ -316,7 +316,7 @@
         そして顧客からの返信メールも、AI が下書きします。<br />
         ボタンを押すだけ。クラゲディールを見てみてください。
       </p>
-      <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+      <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
     </section>
   </LpFrame>
 </template>

@@ -55,7 +55,7 @@
             </div>
             <div class="p-guide__step-grid p-guide__step-grid--2col">
               <div>
-                <p class="c-step__text">このサイトの<strong>［14日間無料で試す］ボタン</strong>から<strong>「Slack に追加」</strong>を押す → Slack の<strong>認可画面で「許可する」</strong>→ インストール完了。完了すると、クラゲくんからあいさつの DM が届きます。</p>
+                <p class="c-step__text">このサイトの<strong>［2月末まで無料で試す］ボタン</strong>から<strong>「Slack に追加」</strong>を押す → Slack の<strong>認可画面で「許可する」</strong>→ インストール完了。完了すると、クラゲくんからあいさつの DM が届きます。</p>
                 <p class="p-guide__caption">※ チームで使う場合も、ワークスペースへの追加は管理者が1回だけ。メンバーの個別インストールは不要です。</p>
               </div>
               <!-- 流れの見え方（LP → 認可 → 完了） -->

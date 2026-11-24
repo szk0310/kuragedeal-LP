@@ -37,7 +37,7 @@
             <li><a href="/help" @click="navOpen = false">よくある質問</a></li>
             <li><a href="/contact" @click="navOpen = false">お問い合わせ</a></li>
           </ul>
-          <a class="c-btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+          <a class="c-btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
         </nav>
 
         <main :id="mainId">
@@ -132,7 +132,7 @@ onUnmounted(() => {
   window.removeEventListener('wheel', onWheel)
 })
 
-// 計測: 「14日間無料で試す」クリックをコンバージョンとして記録（UTM はインストールURLに引き継がない）。
+// 計測: 「2月末まで無料で試す」クリックをコンバージョンとして記録（UTM はインストールURLに引き継がない）。
 const { fire } = useConversion()
 function onTrialClick() {
   fire('trial')

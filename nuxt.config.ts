@@ -16,7 +16,7 @@ export default defineNuxtConfig({
       gtagGa4: process.env.NUXT_PUBLIC_GTAG_GA4 ?? '',        // 例: G-XXXXXXXX
       gtagAdsId: process.env.NUXT_PUBLIC_GTAG_ADS_ID ?? '',   // 例: AW-XXXXXXXXX
       // Google広告コンバージョンラベル（"AW-xxx/labelxxx" の send_to 値）
-      // β終了に伴いadsLabelBeta/adsLabelWaitlistは廃止。トップの「14日間無料で試す」はadsLabelTrial。
+      // β終了に伴いadsLabelBeta/adsLabelWaitlistは廃止。トップの「2月末まで無料で試す」はadsLabelTrial。
       adsLabelTrial: process.env.NUXT_PUBLIC_ADS_LABEL_TRIAL ?? '',
       adsLabelContact: process.env.NUXT_PUBLIC_ADS_LABEL_CONTACT ?? '',
     },
@@ -59,12 +59,12 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Slackに一言書くだけでCRM入力完了。AIが営業コーチとして毎朝ブリーフィング。ひとりから、小さな営業チームまで。PERSONAL 月¥2,980〜。14日間無料でお試しいただけます。',
+            'Slackに一言書くだけでCRM入力完了。AIが営業コーチとして毎朝ブリーフィング。ひとりから、小さな営業チームまで。PERSONAL 月¥2,980〜。2027年2月28日まで無料でお試しいただけます。',
         },
         { property: 'og:title', content: 'クラゲディール — Slackだけで完結するAI営業CRM' },
         {
           property: 'og:description',
-          content: 'Slackに書くだけでCRM入力完了。AIが営業コーチとしてディール確度・次の一手を提案。PERSONAL 月¥2,980〜、14日間無料。',
+          content: 'Slackに書くだけでCRM入力完了。AIが営業コーチとしてディール確度・次の一手を提案。PERSONAL 月¥2,980〜、2月末まで無料。',
         },
         { property: 'og:type', content: 'website' },
         { property: 'og:site_name', content: 'クラゲディール' },

@@ -95,7 +95,7 @@
       <img class="c-cta__illust" src="/lp/img/kurage.svg" alt="クラゲくん" />
       <h2 class="c-cta__ttl">あなたは書くだけ。<br />あとは、クラゲくんにおまかせください。</h2>
       <p class="c-cta__text">ディール確度も、コーチングも、メールも。クラゲくんが、あなたの営業をそっと支えます。</p>
-      <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">14日間無料で試す</a>
+      <a class="c-btn c-cta__btn" :href="installUrl" @click="onTrialClick">2月末まで無料で試す</a>
     </section>
   </LpFrame>
 </template>

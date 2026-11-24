@@ -1,6 +1,6 @@
 // クリック/フォーム成功時のコンバージョン計測（GA4 イベント + Google 広告 conversion）。
 // gtag 未ロード（ID未設定）なら no-op。
-// 'trial' = トップの「14日間無料で試す」クリック（Slackインストールへ離脱する直前に発火）。
+// 'trial' = トップの「2月末まで無料で試す」クリック（Slackインストールへ離脱する直前に発火）。
 // 'contact' = お問い合わせフォーム送信成功時のみ呼ぶこと（二重発火は submitted ガードで防止）。
 type ConvKind = 'trial' | 'contact'
 

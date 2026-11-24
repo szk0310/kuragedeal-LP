@@ -376,7 +376,7 @@
 	width: calc(470 * var(--u));
 	height: calc(113 * var(--u));
 	margin-inline: auto;
-	padding-left: calc(50 * var(--u));
+	padding-left: calc(36 * var(--u));
 	border-radius: calc(20 * var(--u));
 	background: var(--color-accent3);
 	font-size: calc(34 * var(--u));
